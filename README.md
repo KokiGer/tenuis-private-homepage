@@ -1,2 +1,2 @@
-# tenus-private-homepage
-Personal website and CV, build with SvelteKit, Bits UI and Tailwind CSS, based on a custom design system
+# tenuis-private-homepage
+Personal website and CV, built with SvelteKit, Bits UI and Tailwind CSS, based on a custom design system
